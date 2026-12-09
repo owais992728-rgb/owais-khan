@@ -1,0 +1,159 @@
+index.html  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Owais Khan | Official Website</title>
+  <meta name="description" content="Official personal website of Owais Khan, Aspiring Entrepreneur.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: #090909;
+      color: #f5f0e6;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #292116;
+    }
+    .logo { color: #d6b46a; font-size: 23px; font-weight: bold; }
+    nav a {
+      color: #eee;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+    nav a:hover { color: #d6b46a; }
+    .hero {
+      min-height: 78vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 70px 20px;
+    }
+    .crown { color: #d6b46a; font-size: 34px; }
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      margin: 12px 0;
+      letter-spacing: 2px;
+    }
+    .gold { color: #d6b46a; }
+    .hero p { color: #bdb6a9; font-size: 18px; }
+    .btn {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 12px 28px;
+      border: 1px solid #d6b46a;
+      color: #d6b46a;
+      text-decoration: none;
+      border-radius: 3px;
+    }
+    .btn:hover { background: #d6b46a; color: #090909; }
+    section { padding: 75px 10%; }
+    section h2 {
+      color: #d6b46a;
+      font-size: 30px;
+      margin-bottom: 22px;
+    }
+    section p { color: #c4beb3; max-width: 750px; }
+    .line { width: 55px; height: 2px; background: #d6b46a; margin-bottom: 25px; }
+    .journey, .achievement {
+      border: 1px solid #302719;
+      padding: 25px;
+      margin-top: 18px;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #292116;
+      color: #8d877d;
+      font-size: 13px;
+    }
+    @media(max-width: 650px) {
+      header { flex-direction: column; gap: 15px; }
+      nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+      nav a { margin: 0; }
+      section { padding: 55px 7%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">OK.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <div class="crown">♛</div>
+    <h1>OWAIS <span class="gold">KHAN</span></h1>
+    <p>Aspiring Entrepreneur</p>
+    <p>Dream big. Think differently. Build your own path.</p>
+    <a class="btn" href="#about">Discover My Story</a>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="line"></div>
+    <p>
+      I am Owais Khan, an aspiring entrepreneur with a vision
+      to build something meaningful of my own.
+      I believe in learning, creativity, hard work and continuous growth.
+      My journey is just beginning.
+    </p>
+  </section>
+
+  <section id="journey">
+    <h2>My Journey</h2>
+    <div class="line"></div>
+    <div class="journey">
+      <h3 class="gold">The Beginning</h3>
+      <p>
+        Every big journey starts with a small step.
+        I am learning, exploring new ideas and working towards my vision.
+      </p>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements & Goals</h2>
+    <div class="line"></div>
+    <div class="achievement">
+      <h3 class="gold">My Vision</h3>
+      <p>
+        To create my own business, develop useful skills
+        and build something valuable in the future.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="line"></div>
+    <p>For future business and professional enquiries,
+       contact details will be added here.</p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Owais Khan. All Rights Reserved.
+</footer>
+
+</body>
+</html>
