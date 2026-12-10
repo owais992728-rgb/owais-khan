@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://owais992728-rgb.github.io/owais-khan/sitemap.xml
